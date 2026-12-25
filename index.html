@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#2563eb"><link rel="manifest" href="/manifest.json">
+<title>ismail AI</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="logo">✦</div><div><b>ismail AI</b><small>Kişisel yapay zekân</small></div></div>
+    <button id="newChat" class="newchat">＋ Yeni sohbet</button>
+    <div class="side-label">ARAÇLAR</div>
+    <button class="nav active" data-mode="chat">◉ Sohbet</button>
+    <button class="nav" data-mode="image">▧ Görsel oluştur</button>
+    <button class="nav" data-mode="video">▷ Video oluştur</button>
+    <button class="nav" data-mode="voice">♫ Sesli yanıt</button>
+    <div class="side-bottom">İsteklerin bu tarayıcıda saklanır.</div>
+  </aside>
+  <main>
+    <header><button id="menu" class="mobile-menu">☰</button><span id="modeTitle">Sohbet</span><span class="status"><i></i> Hazır</span></header>
+    <section id="messages" class="messages">
+      <div class="welcome"><div class="biglogo">✦</div><h1>Merhaba, ben ismail AI.</h1><p>Bugün ne yapmak istersin?</p>
+        <div class="suggestions"><button data-prompt="Bana uzay hakkında ilginç bilgiler ver.">Uzayı keşfet</button><button data-prompt="Bana bir web oyunu fikri bul.">Oyun fikri bul</button><button data-prompt="Elektronik alanında bir proje öner.">Proje geliştir</button></div>
+      </div>
+    </section>
+    <section id="toolOutput" class="tool-output hidden"></section>
+    <form id="composer" class="composer">
+      <textarea id="prompt" rows="1" placeholder="ismail AI'ye mesaj yaz..."></textarea>
+      <div class="composer-bottom"><span id="hint">Enter ile gönder · Shift+Enter yeni satır</span><button id="send" type="submit">Gönder ↑</button></div>
+    </form>
+    <footer>ismail AI yanıtları hata içerebilir. Önemli bilgileri kontrol et.</footer>
+  </main>
+</div>
+<script src="/app.js"></script>
+</body></html>
